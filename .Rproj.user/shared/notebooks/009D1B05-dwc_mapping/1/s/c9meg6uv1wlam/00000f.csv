@@ -1,5 +1,0 @@
-"0","library(tidyverse)      # To do data science"
-"0","library(here)           # To find files"
-"0","library(janitor)        # To clean input data"
-"0","library(digest)         # To generate hashes"
-"0","library(rgbif)          # To use GBIF services"

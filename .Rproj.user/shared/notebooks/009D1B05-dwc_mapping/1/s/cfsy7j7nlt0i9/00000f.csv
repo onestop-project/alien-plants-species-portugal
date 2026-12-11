@@ -1,5 +1,0 @@
-"0","installed <- rownames(installed.packages())"
-"0","required <- c(""tidyverse"", ""here"", ""janitor"", ""digest"", ""rgbif"")"
-"0","if (!all(required %in% installed)) {"
-"0","  install.packages(required[!required %in% installed])"
-"0","}"
