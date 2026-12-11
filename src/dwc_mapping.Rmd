@@ -1,6 +1,6 @@
 ---
 title: "Darwin Core mapping"
-subtitle: "For: Checklist of alien macrofungi in Portugal"
+subtitle: "For: Checklist of alien plants in mainland Portugal"
 author:
 - Lien Reyserhove
 - Sanne Govaert
